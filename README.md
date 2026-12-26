@@ -1,20 +1,44 @@
-# Blackjack Table (Scrimba Refactor)
+# 🃏 Blackjack Table
 
-A refactored web version of the Scrimba Blackjack exercise built with HTML, CSS, and vanilla JavaScript (bundled/served with Vite)[cite: 1, 2, 3, 4]. Started as a course exercise and expanded to improve UI layout, player onboarding, and score calculation before implementing full official Blackjack rules.
+A browser Blackjack game built with HTML, CSS and vanilla JavaScript, powered by Vite. It started as a Scrimba course exercise and was refactored with a new table UI, player onboarding and smarter Ace scoring.
+
+**▶️ [Play the live demo](https://blackjack-game-94oh.netlify.app/)**
+
+## Features
+
+- **Player onboarding:** enter your name, then take a seat at the table.
+- **Saved player data:** `localStorage` keeps it across pages, and visitors without a name are redirected to the start page.
+- **Dynamic Aces:** an Ace counts as 11, and drops to 1 if the total would exceed 21.
+- **Polished table UI:** felt table, glass-style HUD, card deal animations and aligned numbers.
+- **Clear game controls:** Start Game, New Card and Stand are disabled when unavailable.
+- **Responsive layout:** designed for desktop and mobile.
+
+> **Note:** full official Blackjack rules are not implemented yet.
 
 ## What Changed From the Exercise
-- **Multi-page onboarding flow:** Separated player name entry (`index.html` + `onboarding.js`) from the table (`game.html` + `index.js`), persisting player data in `localStorage` and redirecting unauthenticated visits to `index.html`.
-- **Card & score refactoring:** Replaced raw numeric draws with card objects (`label`, `suit`, `value`, `isRed`) and added dynamic Ace handling (`11` -> `1` when total exceeds `21`)[cite: 3].
-- **UI & state polish:** Upgraded the felt table layout with a glassmorphic HUD, card deal animations, `tabular-nums` alignment, and `disabled` button states (`START GAME`, `NEW CARD`, `STAND`)[cite: 1, 2, 3].
-- **Bug fixes:** Fixed the `function` typo in the original draw helper and guarded DOM/state transitions across pages[cite: 3].
+
+- Split name entry and gameplay into two pages.
+- Replaced raw numbers with card objects (`label`, `suit`, `value`, `isRed`).
+- Added Ace handling and guarded state transitions between pages.
+- Redesigned the table interface.
 
 ## Project Structure
-- `index.html` / `onboarding.js` — Player name entry and `localStorage` persistence
-- `game.html` / `index.js` — Table UI, card rendering, Ace scoring, and turn controls
-- `index.css` — Shared styling and responsive viewport setup (`images/table.png`)[cite: 1, 2, 3]
-- `package.json` / `vite.config.js` — Vite configuration and scripts[cite: 4, 6]
+
+| File | Purpose |
+| --- | --- |
+| `index.html`, `onboarding.js` | Name entry and saving player data |
+| `game.html`, `index.js` | Table UI, cards, scoring and turn controls |
+| `index.css` | Shared and responsive styles |
+| `images/table.png` | Table background |
+| `package.json`, `vite.config.js` | Scripts and Vite configuration |
 
 ## Run Locally
+
+Requires [Node.js](https://nodejs.org/).
+
 ```bash
 npm install
-npm run dev 
+npm run dev
+```
+
+Then open the local URL shown in the terminal.
