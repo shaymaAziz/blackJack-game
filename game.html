@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blackjack Table</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="table-shell">
+      <header class="hud">
+        <div class="player-meta">
+          <span id="player-el">Player: $200</span>
+          <a href="./index.html" class="ghost-link">Change Name</a>
+        </div>
+      </header>
+
+      <h1>Blackjack</h1>
+      <p id="message-el" aria-live="polite">Want to play a round?</p>
+
+      <section class="hand-area">
+        <div id="cards-el" class="cards-row" aria-label="Cards"></div>
+        <p id="sum-el" class="tabular">Sum: 0</p>
+      </section>
+
+      <div class="actions">
+        <button id="start-btn" type="button">START GAME</button>
+        <button id="hit-btn" type="button" disabled>NEW CARD</button>
+        <button id="stand-btn" type="button" disabled>STAND</button>
+      </div>
+    </main>
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blackjack — Enter Table</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body class="onboarding-page">
+    <main class="table-shell onboarding-shell">
+      <h1>Blackjack</h1>
+      <p class="modal-subtitle">Enter your name to save your session and go to the table.</p>
+
+      <form id="player-form" class="onboarding-form">
+        <label for="player-name-input" class="sr-only">Player name</label>
+        <input
+          id="player-name-input"
+          type="text"
+          maxlength="24"
+          placeholder="e.g. Shayma"
+          autocomplete="nickname"
+          required
+        />
+        <button type="submit">Enter Table</button>
+      </form>
+    </main>
+
+    <script type="module" src="onboarding.js"></script>
+  </body>
+</html>

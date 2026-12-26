@@ -1,0 +1,14 @@
+{
+  "name": "Blackjack Table — Interactive Card Game (Refactored)",
+  "description": "An interactive Blackjack card game built with HTML, CSS, and JavaScript. This project has been refactored for improved code structure and maintainability.",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
